@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "poliot",
+  "version": "1.0.0",
+  "name": "Poliot Hack",
+  "authors": [
+    "Tsvetkovilya"
+  ],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {},
+  "mixins": [
+    "poliot.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.1",
+    "java": ">=21"
+  }
+}
